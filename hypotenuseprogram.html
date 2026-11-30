@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HYPOTENUSE</title>
+</head>
+<body>
+    <script>
+
+        alert(".the hypotenuse program.")
+        let name = prompt("What is your name? ");
+        alert("Welcome, " + name);
+
+        let opp = parseInt(prompt("Enter the opposite side of the triangle in cm: "));
+        let adj = parseInt(prompt("Enter the adjacent side of the triangle in cm: "));
+
+        let hyp = Math.sqrt(opp**2 + adj**2).toFixed(2);
+        alert("The hypotenuse of the triangle is " + hyp + " cm.");
+
+    </script>
+</body>
+</html>

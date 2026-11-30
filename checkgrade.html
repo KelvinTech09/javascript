@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check Grade</title>
+</head>
+<body>
+    <script>
+
+        // LOGICAL OPERATORS (&& || != )
+        let name = prompt("Enter your name: ");
+        let grade = prompt("Enter your grade: ");
+
+        if(grade >= 85){
+            let msg = `Excellent score of ${grade}, ${name}`;
+            alert(msg);
+        }else if(grade < 85 && grade >= 75){
+            let msg = `Good score of ${grade}, ${name}`;
+            alert(msg);
+        }else{
+            let msg = `The score of ${grade} is not too okay, ${name}`
+        }
+
+    </script>
+</body>
+</html>
