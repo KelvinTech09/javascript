@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product</title>
+</head>
+<body>
+
+    <input type="number" placeholder="Enter first integer" id="x" /> <br> <br>
+    <input type="number" placeholder="Enter 2nd integer" id="y" /> <br> <br>
+    <input type="number" placeholder="Enter 3rd integer" id="z" /> <br> <br>
+
+    <h3 id="product"></h3>
+
+    <button onclick="findProduct()">Find the Product</button>
+    
+    <script>
+        var xVal, yVal, zVal;
+        var x, y, z, result, product;
+
+        xVal = document.querySelector('#x');
+        yVal = document.querySelector('#y');
+        zVal = document.querySelector('#z');
+        product = document.querySelector('#product');
+        
+        function findProduct(){
+        
+        x=parseInt (xVal.value);
+        y=parseInt (yVal.value);
+        z=parseInt (zVal.value);
+        result = (x*y*z);
+        product.textContent = `The product is ${result} `;
+        }
+    </script>
+
+</body>
+</html>
