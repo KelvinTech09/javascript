@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summaker</title>
+</head>
+<body>
+<!-- 
+    Algorithm
+    1. Understand the program
+    2. Get the 3 numbers, say a,b and c and convert them to int
+    3. Add the num ers together and display the sum(result)
+    -->
+
+    <input type="number" placeholder="Enter first number" id="a" /> <br> <br>
+    <input type="number" placeholder="Enter 2nd number" id="b" /> <br> <br>
+    <input type="number" placeholder="Enter 3rd number" id="c" /> <br> <br>
+
+    <h4 id="result"></h4>
+
+    <button onclick="findSum()">Calculate Sum</button>
+
+    <script>
+        // let the 3 numbers be a, b and c
+        let a = document.querySelector('#a');
+        let b = document.querySelector('#b');
+        let c = document.querySelector('#c');
+        let r = document.querySelector('#result');
+        //
+        function findSum(){
+            var sum = parseInt(a.value) + parseInt(b.value) + parseInt(c.value);
+            r.textContent = `Sum is ${sum}`;
+        }
+        
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greeting Machine</title>
+</head>
+<body>
+
+    <input type="text" placeholder="Enter your name" id="name">
+
+    <h2 style="justify-self: center;" id="msg"></h2>
+    <button onclick="getGreeting()">SHOW GREETING</button>
+
+    <script>
+        
+
+        function getGreeting(){
+
+            let name = document.querySelector('#name').value;
+        let msg = document.querySelector('#msg');
+
+            var now = new Date();
+            let hour = now.getHours();
+            if (hour < 12){
+                msg.textContent = `Good morning, ${name}`;
+            }else if(hour >= 12){
+                hour = hour - 12;
+                if(hour < 6){
+                    msg.textContent = `Good Afternoon, ${name}`;
+                }else{
+                    msg.textContent = `Good evening, ${name}`;
+                }
+            }
+        }
+    </script>
+
+
+</body>
+</html>

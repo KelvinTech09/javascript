@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRADECHECKER2</title>
+</head>
+<body>
+    <h1 style="justify-self: center;">DA GRADE CHECKER</h1>
+    <input type="number" placeholder="Enter: your grade /100%" id="total">
+
+    <h2 style="justify-self: center;" id="grade"></h2>
+
+    <button onclick="getGrade()">Get Grade</button>
+
+    <script>
+        let total = document.querySelector('#total');
+        let grade = document.querySelector('#grade')
+
+        function getGrade(){
+            var dagrade = parseInt(total.value)
+            if (dagrade >= 90){
+                dagrade = "A+"
+            }else if(dagrade < 90 && dagrade >= 80){
+                dagrade = "A"
+            }else if(dagrade < 80 && dagrade >= 70){
+                dagrade = "B"
+            }else if(dagrade < 70 && dagrade >= 60){
+                dagrade = "C. Work harder."
+            }else if(dagrade < 60 && dagrade >= 50){
+                dagrade = "D. Maybe don't show your parents."
+            }else{
+                dagrade = "F. Its ok, school isn't for everyone"
+            }
+            grade.textContent = `Your grade is: ${dagrade}`;
+        }
+    </script>
+
+</body>
+</html>
