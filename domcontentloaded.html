@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1 id="message">Message will appear here.</h1>
+    <button id="mybutton">Check Event</button>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function(){
+            const button = document.querySelector('#mybutton');
+
+            button.addEventListener("click", function(){
+                document.querySelector("#message").innerHTML = "Button clicked!";
+            });
+        });
+    </script>
+</body>
+</html>

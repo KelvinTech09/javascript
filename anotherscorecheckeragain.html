@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>anotherscorechecker</title>
+</head>
+<body>
+    <h1>Enter a score (0-100): </h1>
+    <input type="number" id="inputito">
+    <button style="background-color: aquamarine;" onclick="basicGrade()">Check score</button>
+    <h2 id="result"></h2>
+
+    <button id="event-btn">Check Event</button>
+
+    <script>
+
+        function basicGrade(){
+            let score = document.querySelector('#inputito').value;
+        let result = document.querySelector('#result');
+
+        if (score >= 50){
+            result.innerHTML = "You passed.";
+        }else{
+            result.innerHTML = "Try again.";
+        }
+    }
+
+    let evenBtn = document.querySelector('#event-btn');
+    evenBtn.addEventListener("click", basicGrade);
+    </script>
+</body>
+</html>
